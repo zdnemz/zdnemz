@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "High thoughts must have high language."
+> "My definition of success is control."
 >
-> — Aristophanes
+> — Kenneth Branagh
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
