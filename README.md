@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "My definition of success is control."
+> "One never does wrong by doing right."
 >
-> — Kenneth Branagh
+> — Norman Vincent Peale
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
