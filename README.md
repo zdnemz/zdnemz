@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "One never does wrong by doing right."
+> "He who knows how to wait need make no concessions."
 >
-> — Norman Vincent Peale
+> — Sigmund Freud
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
