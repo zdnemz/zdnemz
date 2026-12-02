@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "He who knows how to wait need make no concessions."
+> "Absurdity is the ecstasy of intellectualism."
 >
-> — Sigmund Freud
+> — Criss Jami
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
