@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "Absurdity is the ecstasy of intellectualism."
+> "The greatest value of a picture is when it forces us to notice what we never expected to see."
 >
-> — Criss Jami
+> — John Tukey
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
