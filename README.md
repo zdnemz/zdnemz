@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."
+> "From morning till night, we should never rely on a single thing."
 >
-> — Miguel de Cervantes
+> — Huang Po
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
