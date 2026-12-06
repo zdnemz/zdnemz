@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "From morning till night, we should never rely on a single thing."
+> "A leader leads by example, not by force."
 >
-> — Huang Po
+> — Sun Tzu
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
