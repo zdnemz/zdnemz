@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "A leader leads by example, not by force."
+> "The salvation of the world lies in the human heart."
 >
-> — Sun Tzu
+> — Vaclav Havel
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
