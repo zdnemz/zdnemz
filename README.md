@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "Stop wasting time defending your problems and work on addressing them instead."
+> "It's much better to do good in a way that no one knows anything about it."
 >
-> — Celestine Chua
+> — Leo Tolstoy
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
