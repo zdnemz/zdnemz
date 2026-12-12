@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "Nothing is really work unless you would rather be doing something else."
+> "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."
 >
-> — James Matthew Barrie
+> — Andrew Carnegie
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
