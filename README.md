@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."
+> "To become what you are not, behave as you do not."
 >
-> — Andrew Carnegie
+> — T.S. Eliot
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
