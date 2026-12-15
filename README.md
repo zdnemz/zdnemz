@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "A goal is a dream with a deadline."
+> "You are not only responsible for what you say, but also for what you do not say."
 >
-> — Napoleon Hill
+> — Martin Luther
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
