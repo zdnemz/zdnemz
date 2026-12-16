@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "You are not only responsible for what you say, but also for what you do not say."
+> "A dream you dream alone is only a dream. A dream you dream together is reality."
 >
-> — Martin Luther
+> — Yoko Ono
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
