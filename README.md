@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "A dream you dream alone is only a dream. A dream you dream together is reality."
+> "Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."
 >
-> — Yoko Ono
+> — Robert Kiyosaki
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
