@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "Others have seen what is and asked why. I have seen what could be and asked why not"
+> "Health is the greatest of all possessions."
 >
-> — Pablo Picasso
+> — Jonathan Swift
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
