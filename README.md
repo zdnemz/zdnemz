@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "Health is the greatest of all possessions."
+> "We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."
 >
-> — Jonathan Swift
+> — Mother Teresa
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
