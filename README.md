@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."
+> "Facts are the enemy of truth."
 >
-> — Mother Teresa
+> — Miguel de Cervantes
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
