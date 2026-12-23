@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "Facts are the enemy of truth."
+> "You are not only responsible for what you say, but also for what you do not say."
 >
-> — Miguel de Cervantes
+> — Martin Luther
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
