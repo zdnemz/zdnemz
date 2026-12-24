@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "You are not only responsible for what you say, but also for what you do not say."
+> "In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."
 >
-> — Martin Luther
+> — Eric Hoffer
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
