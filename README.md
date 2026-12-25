@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."
+> "Change is hardest at the beginning, messiest in the middle and best at the end."
 >
-> — Eric Hoffer
+> — Robin Sharma
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
