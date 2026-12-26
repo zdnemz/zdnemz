@@ -70,9 +70,9 @@ Fullstack developer with three years of mostly self-directed freelance experienc
 ## 💬 Quote of the Day
 
 <!-- QUOTEOTD:START -->
-> "Change is hardest at the beginning, messiest in the middle and best at the end."
+> "Preoccupied with a single leaf you won't see the tree."
 >
-> — Robin Sharma
+> — Unknown
 <!-- QUOTEOTD:END -->
 
 ## 📬 Connect With Me
